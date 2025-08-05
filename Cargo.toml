@@ -1,0 +1,14 @@
+[package]
+name = "cs50_rust"
+version = "1.0.0"
+edition = "2024"
+authors = ["Richard Dias Alves <dev@richardalves.com>"]
+description = "Simple input functions for Rust, inspired by CS50's library"
+repository = "https://github.com/richarddalves/cs50_rust"
+readme = "README.md"
+license = "Apache-2.0"
+keywords = ["cs50", "input", "teaching", "beginner", "learning"]
+categories = ["command-line-interface"]
+
+[dependencies]
+# No external dependencies needed
